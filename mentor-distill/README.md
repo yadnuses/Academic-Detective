@@ -133,4 +133,4 @@ curl http://127.0.0.1:5050/v1/models
 
 ## License
 
-MIT
+[MIT + NO CLAUDE License (MITNC-1.0)](../LICENSE)
